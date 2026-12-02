@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PrestOra — Suivi des prestations et de la paie</title>
+    <meta name="description" content="PrestOra : suivi des prestations d'enseignement et des états de paie. Application Android." />
+    <meta name="theme-color" content="#7B3AED" />
+    <link rel="icon" href="./logo.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./app.css" />
+    <script>
+      /* Thème appliqué avant l'affichage : choix mémorisé, sinon réglage du téléphone */
+      (function () {
+        var t = null
+        try { t = localStorage.getItem('theme') } catch (e) {}
+        if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.setAttribute('data-theme', t)
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script defer src="./app.js"></script>
+  </body>
+</html>

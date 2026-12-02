@@ -1,0 +1,5 @@
+Les APK ne sont plus dans le site : ils sont téléchargés depuis GitHub Releases.
+Les liens se règlent dans src/config/site.js (champ `url` de chaque APK).
+
+Pour héberger un APK dans le site à la place, laissez `url: ''` et déposez le fichier ici,
+sous le nom indiqué dans `file`.
